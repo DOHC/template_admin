@@ -1,0 +1,41 @@
+{
+  "defaultProject": "apak-backup",
+  "projects": [
+    {
+      "id": "apak-backup",
+      "name": "Apak.Backup",
+      "description": "Резервное копирование",
+      "config": "project.json"
+    },
+    {
+      "id": "apak-monitoring",
+      "name": "Apak.Monitoring",
+      "description": "Мониторинг сайтов",
+      "config": "project.json"
+    },
+    {
+      "id": "apak-hosting",
+      "name": "Apak.Hosting",
+      "description": "Панель управления хостингом",
+      "config": "project.json"
+    },
+    {
+      "id": "apak-notifications",
+      "name": "APAK.Notifications",
+      "description": "Система уведомлений",
+      "config": "project.json"
+    },
+    {
+      "id": "asg-tracker",
+      "name": "ASG Tracker",
+      "description": "Трекер и контроль задач",
+      "config": "project.json"
+    },
+    {
+      "id": "demo",
+      "name": "Apak Admin Demo",
+      "description": "Нейтральная демонстрационная тема",
+      "config": "project.json"
+    }
+  ]
+}
