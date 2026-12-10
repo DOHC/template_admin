@@ -1,0 +1,22 @@
+{
+  "id": "apak-id",
+  "name": "ApakID",
+  "shortName": "ID",
+  "logo": "logo.svg",
+  "theme": {
+    "colors": {
+      "primary": "#078FF2",
+      "accent": "#35B8FF",
+      "primarySoft": "#102F5A",
+      "sidebar": "#06152E",
+      "sidebarPanel": "#0A2142",
+      "background": "#06142A",
+      "surface": "#0B1D38",
+      "surface2": "#10284A",
+      "surface3": "#17375F",
+      "success": "#26C98B",
+      "warning": "#F2B84B",
+      "danger": "#F06B7A"
+    }
+  }
+}
