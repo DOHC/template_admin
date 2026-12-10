@@ -3,7 +3,7 @@
 Универсальный адаптивный HTML-шаблон административных панелей Apak.
 
 ## Демо
-После включения GitHub Pages (Settings → Pages → Deploy from a branch → main / root):
+Включите GitHub Pages в Settings → Pages → Build and deployment → Deploy from a branch, выберите ветку `main` и папку `/ (root)`. После публикации сайт будет доступен по адресу:
 https://dohc.github.io/template_admin/
 
 ## Возможности
