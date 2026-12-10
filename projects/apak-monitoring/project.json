@@ -1,0 +1,18 @@
+{
+  "id": "apak-monitoring",
+  "name": "Apak.Monitoring",
+  "shortName": "Mon",
+  "logo": "logo.svg",
+  "theme": {
+    "colors": {
+      "primary": "#11a889",
+      "accent": "#52d4b5",
+      "primarySoft": "#11a889",
+      "sidebar": "#101d1c",
+      "sidebarPanel": "#172725",
+      "success": "#27b78a",
+      "warning": "#e5a344",
+      "danger": "#e36c75"
+    }
+  }
+}
