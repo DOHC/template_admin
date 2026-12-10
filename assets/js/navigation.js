@@ -1,0 +1,2 @@
+// Navigation is delegated by App.bindGlobal. This module is kept separate so projects can replace routing.
+window.AdminNavigation={go(page){window.navigate(page);},setWorkspace(name){if(window.App){window.App.workspace=name;window.App.renderNav();}}};
