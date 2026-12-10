@@ -8,6 +8,12 @@
       "config": "project.json"
     },
     {
+      "id": "apak-id",
+      "name": "ApakID",
+      "description": "Единая идентификация и авторизация",
+      "config": "project.json"
+    },
+    {
       "id": "apak-monitoring",
       "name": "Apak.Monitoring",
       "description": "Мониторинг сайтов",
