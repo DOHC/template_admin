@@ -5,14 +5,18 @@
   "logo": "logo.svg",
   "theme": {
     "colors": {
-      "primary": "#8064d8",
-      "accent": "#b19aff",
-      "primarySoft": "#8064d8",
-      "sidebar": "#101d1c",
-      "sidebarPanel": "#172725",
-      "success": "#27b78a",
-      "warning": "#e5a344",
-      "danger": "#e36c75"
+      "primary": "#F97316",
+      "accent": "#FFB21C",
+      "primarySoft": "#3A2414",
+      "sidebar": "#081626",
+      "sidebarPanel": "#10243A",
+      "background": "#071321",
+      "surface": "#0D1D2D",
+      "surface2": "#13263A",
+      "surface3": "#1B344B",
+      "success": "#28C78A",
+      "warning": "#FFB84D",
+      "danger": "#F06A72"
     }
   }
 }
