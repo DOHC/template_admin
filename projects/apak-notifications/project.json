@@ -1,0 +1,18 @@
+{
+  "id": "apak-notifications",
+  "name": "APAK.Notifications",
+  "shortName": "Notify",
+  "logo": "logo.svg",
+  "theme": {
+    "colors": {
+      "primary": "#d58a38",
+      "accent": "#ffc06b",
+      "primarySoft": "#d58a38",
+      "sidebar": "#101d1c",
+      "sidebarPanel": "#172725",
+      "success": "#27b78a",
+      "warning": "#e5a344",
+      "danger": "#e36c75"
+    }
+  }
+}
