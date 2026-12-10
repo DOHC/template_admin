@@ -1,0 +1,18 @@
+{
+  "id": "apak-backup",
+  "name": "ApakBackup",
+  "shortName": "Backup",
+  "logo": "logo.svg",
+  "theme": {
+    "colors": {
+      "primary": "#1688d4",
+      "accent": "#49b9f2",
+      "primarySoft": "#1688d4",
+      "sidebar": "#101d1c",
+      "sidebarPanel": "#172725",
+      "success": "#27b78a",
+      "warning": "#e5a344",
+      "danger": "#e36c75"
+    }
+  }
+}
