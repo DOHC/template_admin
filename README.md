@@ -18,6 +18,7 @@ https://dohc.github.io/template_admin/
 - `projects/registry.json` — каталог проектов.
 - `projects/<project-id>/project.json` — метаданные и CSS-токены проекта.
 - `projects/<project-id>/logo.svg` — логотип проекта.
+- [`logos/`](logos/README.md) — каталог окончательных фирменных логотипов по проектам: PNG с прозрачным внешним фоном и векторные SVG.
 - `assets/css/` — стили.
 - `assets/js/` — загрузка проекта, навигация и демо-поведение.
 - `components/` — повторно используемые части оболочки.
