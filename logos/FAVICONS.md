@@ -16,7 +16,7 @@
 | ASG трекер | Метка местоположения | Малиновый | [favicon.svg](asg-tracker/favicon.svg) | [favicon.ico](asg-tracker/favicon.ico) |
 | APAK.Notifications | Колокольчик | Золотисто-жёлтый | [favicon.svg](apak-notifications/favicon.svg) | [favicon.ico](apak-notifications/favicon.ico) |
 
-Для Backup, ASG и Notifications это самостоятельные фавиконы. Полные фирменные логотипы с роботом и названием для этих проектов пока ожидают разработки.
+Для Backup и ASG полные фирменные логотипы с роботом и названием пока ожидают разработки. Для APAK.notifications доступен [полный логотип с роботом и рацией](apak-notifications/README.md); его самостоятельный фавикон с колокольчиком сохраняется.
 
 ## Файлы в каждой папке проекта
 

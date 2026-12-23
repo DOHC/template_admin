@@ -39,3 +39,28 @@ Use case: background-extraction. Image 1 is the exact FINAL APPROVED {name} logo
 
 Каждый SVG содержит `viewBox="0 0 1254 1254"`, название проекта и векторные контуры. Внешние ресурсы, шрифты и встроенные растровые изображения не используются. Итоговые SVG отрендерены и визуально проверены на белом фоне.
 
+## APAK.notifications
+
+Полный логотип создан 23 декабря 2026 года встроенным генератором изображений. Референсы: ApakID — характер и внешний вид робота; Apak.Hosting — форма щита и композиция; существующий фавикон Notifications — золотисто-жёлтая гамма. Выбрана рация как устройство связи. Надпись: `APAK.notifications`.
+
+### Промпт генерации
+
+```text
+Use case: logo-brand.
+Create ONE finished full-size brand logo for "APAK.notifications", a service for notifications and communications, as a sibling of the supplied Apak logos.
+Reference image 1 (ApakID) defines the exact familiar mascot: cute friendly white robot with rounded helmet, dark faceplate, curved happy eyes, round ear discs, rounded hands and clean dark contours.
+Reference image 2 (Apak.Hosting) defines the family composition: a rounded tall shield, thick colored exterior rim, white inset border, dark opaque interior, large robot in the upper two thirds, an orbital swoosh and bold centered wordmark, with one small thematic icon underneath.
+Reference image 3 (Notifications bell favicon) is ONLY the established GOLDEN-YELLOW color identity; do not copy it as the full illustration.
+The robot must be the same recognisable character, now actively using a HANDHELD TWO-WAY RADIO / WALKIE-TALKIE. One rounded white hand holds a clearly recognizable dark radio near the robot's cheek; the radio has a short antenna, a simple speaker grille, a small golden screen and a large side talk button. Pose is friendly, alert and helpful, as if delivering an important message. The other hand can lightly support the device. Keep the radio large enough to identify immediately. Do not include a tablet, server stack or phone.
+Color identity: bright GOLDEN YELLOW and warm lemon-gold highlights, with deep charcoal / very dark warm-brown shield interior, white mascot and restrained pale-gray shading. Main accent approximately #FFC400, light gold #FFE66A, dark interior #211819. Keep the primary accent visibly YELLOW-GOLD, not Hosting orange, not blue, not green, not purple. Use the same polished smooth vector-style illustration quality and restrained glossy shading as the references.
+A simple gold signal-wave motif near the radio can communicate transmission. Below the wordmark place ONE compact white-and-gold notification chat-bubble symbol containing a bell. Avoid clutter and unnecessary small icons. Retain the characteristic broad golden orbital swoosh under the robot.
+Render the brand text EXACTLY as "APAK.notifications": uppercase A P A K, a period, then lowercase n o t i f i c a t i o n s. One centered horizontal line, bold clean white sans-serif, fully readable and carefully spelled. No other lettering, labels or slogans.
+Preserve the recognizable family shield silhouette and well-balanced composition. Square canvas with a comfortable transparent margin around every outer edge, no cropping.
+Output a finished logo with a genuinely transparent exterior (alpha). Only the area OUTSIDE the shield is transparent. The complete shield interior, robot, lettering and device must be fully opaque. No backdrop, no mockup, no checkerboard texture, no exterior shadow, no fuzzy halo or detached particles. Crisp clean closed outer outline.
+```
+
+PNG получен с прозрачным внешним фоном, размер 1254 × 1254, RGBA. Отдельно проверен на белом и тёмном фоне. SVG подготовлен цветной трассировкой VTracer 0.6.15 по общим параметрам выше; размеры и viewBox — 1254 × 1254. Контуры сохраняют рисунок и надпись, часть градиентов воспроизводится упрощёнными цветовыми областями.
+
+Свечение двух глаз дополнительно сглажено средствами самого SVG: мелкие ступенчатые контуры ореола заменены золотистыми копиями центральных контуров с двумя фильтрами `feGaussianBlur`. Белые центральные контуры глаз сохранены. Сравнение рендеров подтвердило, что за пределами области глаз изображение не изменилось. В итоговом SVG 129 контуров и 2 фильтра, встроенных растров и внешних зависимостей нет.
+
+
