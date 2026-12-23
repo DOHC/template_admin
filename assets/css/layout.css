@@ -53,8 +53,8 @@
 .profile-link > .icon { width: 23px; height: 23px; }
 .profile-link > .profile-arrow { width: 18px; height: 18px; margin-left: auto; }
 .profile-link[aria-current="page"] { color: var(--brand-accent); }
-.main-area { min-width: 0; }
-.topbar { height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 0 clamp(24px, 3.5vw, 52px); border-bottom: 1px solid var(--border); background: color-mix(in srgb, var(--bg) 94%, transparent); position: sticky; top: 0; z-index: 10; backdrop-filter: blur(14px); }
+.main-area { width: 100%; min-width: 0; }
+.topbar { height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 0 var(--content-gutter); border-bottom: 1px solid var(--border); background: color-mix(in srgb, var(--bg) 94%, transparent); position: sticky; top: 0; z-index: 10; backdrop-filter: blur(14px); }
 .topbar-navigation { display: flex; align-items: center; gap: 14px; min-width: 0; }
 .breadcrumbs { min-width: 0; }
 .breadcrumbs ol { display: flex; align-items: center; gap: 10px; list-style: none; margin: 0; padding: 0; font-size: 12px; color: var(--muted); }
@@ -83,9 +83,9 @@
 .notification-read:hover { background: var(--surface-2); }
 .notification-read:disabled { cursor: default; color: var(--muted); }
 .notification-read .icon { width: 20px; height: 20px; }
-.page-content { width: 100%; min-width: 0; max-width: none; padding: clamp(24px, 3.5vw, 52px); margin: 0; outline: none; }
+.page-content { width: 100%; min-width: 0; max-width: none; padding: 32px var(--content-gutter); margin: 0; outline: none; }
 .mobile-menu, .sidebar-close { display: none; }
-.sidebar-backdrop { position: fixed; inset: 0; background: #02081799; backdrop-filter: blur(3px); z-index: 30; }
+.sidebar-backdrop { position: fixed; inset: 0; background: #00000099; backdrop-filter: blur(3px); z-index: 30; }
 @media (max-height: 800px) and (min-width: 981px) {
   .sidebar-branding { padding-top: 6px; padding-bottom: 12px; }
   .sidebar-brand { height: 102px; }

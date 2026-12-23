@@ -8,13 +8,6 @@
     "colors": {
       "primary": "#D92D20",
       "accent": "#FF8177",
-      "primarySoft": "#4B211F",
-      "sidebar": "#1C1317",
-      "sidebarPanel": "#2A1D23",
-      "background": "#181115",
-      "surface": "#24191E",
-      "surface2": "#302128",
-      "surface3": "#402B34",
       "success": "#27B78A",
       "warning": "#E5A344",
       "danger": "#F97078"

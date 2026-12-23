@@ -1,4 +1,5 @@
 /* Shared shell, project branding and navigation. No framework or build step required. */
+const appRelease = document.querySelector('meta[name="app-release"]')?.content || "local";
 const storage = {
   get(key) { try { return localStorage.getItem(key); } catch { return null; } },
   set(key, value) { try { localStorage.setItem(key, value); } catch { /* Private browsing can disable storage. */ } }
@@ -50,7 +51,9 @@ function icon(name, className = "") {
   return `<svg class="icon ${className}" aria-hidden="true"><use href="assets/icons/admin.svg#${name}"></use></svg>`;
 }
 async function readResource(path, asJSON = false) {
-  const response = await fetch(path);
+  const url = new URL(path, document.baseURI);
+  url.searchParams.set("v", appRelease);
+  const response = await fetch(url, { cache: "no-cache" });
   if (!response.ok) throw new Error(`Failed to load ${path}: ${response.status}`);
   return asJSON ? response.json() : response.text();
 }
@@ -156,20 +159,17 @@ const App = {
     root.dataset.theme = this.theme;
     root.style.setProperty("--brand-primary", primary);
     root.style.setProperty("--brand-accent", light ? (colors.lightAccent || `color-mix(in srgb, ${primary} 60%, #102035)`) : (colors.accent || primary));
-    const soft = colors.primarySoft && colors.primarySoft.toLowerCase() !== primary.toLowerCase()
-      ? colors.primarySoft : `color-mix(in srgb, ${primary} 20%, ${colors.sidebar || "#101b2c"})`;
-    root.style.setProperty("--brand-soft", light ? `color-mix(in srgb, ${primary} 11%, #fff)` : soft);
+    root.style.setProperty("--brand-soft", light ? `color-mix(in srgb, ${primary} 11%, #fff)` : "var(--surface-3)");
     root.style.setProperty("--on-brand", textOnColor(primary));
-    for (const [css, key] of Object.entries({ "--bg": "background", "--surface": "surface", "--surface-2": "surface2", "--surface-3": "surface3", "--sidebar-bg": "sidebar", "--sidebar-panel": "sidebarPanel" })) {
-      if (!light && colors[key]) root.style.setProperty(css, colors[key]);
-      else root.style.removeProperty(css);
-    }
+    // Surface colours are shared by every project; only accents belong to a brand.
+    // Remove legacy inline values as well, so switching projects cannot tint the shell.
+    for (const css of ["--bg", "--surface", "--surface-2", "--surface-3", "--sidebar-bg", "--sidebar-panel"]) root.style.removeProperty(css);
     for (const key of ["success", "warning", "danger"]) {
       if (colors[key]) root.style.setProperty(`--${key}`, colors[key]);
       else root.style.removeProperty(`--${key}`);
     }
     document.querySelectorAll("[data-theme-choice]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.themeChoice === this.theme)));
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", light ? "#f3f6f7" : (colors.background || "#101918"));
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", getComputedStyle(root).getPropertyValue("--bg").trim());
     storage.set("apak-theme", this.theme);
   },
   toggleTheme() { this.theme = this.theme === "dark" ? "light" : "dark"; this.applyTheme(); },

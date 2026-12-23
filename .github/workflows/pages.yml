@@ -24,6 +24,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Version static assets
+        run: python3 scripts/prepare_pages.py "$GITHUB_SHA"
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 

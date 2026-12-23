@@ -7,9 +7,6 @@
     "colors": {
       "primary": "#d65c75",
       "accent": "#ff91a7",
-      "primarySoft": "#d65c75",
-      "sidebar": "#101d1c",
-      "sidebarPanel": "#172725",
       "success": "#27b78a",
       "warning": "#e5a344",
       "danger": "#e36c75"
