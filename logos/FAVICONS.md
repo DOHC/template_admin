@@ -14,9 +14,9 @@
 | Apak.КВН | Внешний контур щита, робот в маске и крупный кулак | Фиолетовый | [favicon.svg](apak-kvn/favicon.svg) | [favicon.ico](apak-kvn/favicon.ico) |
 | Apak.Backup | Крупная стрелка восстановления и блок хранения | Бирюзовый | [favicon.svg](apak-backup/favicon.svg) | [favicon.ico](apak-backup/favicon.ico) |
 | ASG трекер | Метка местоположения | Малиновый | [favicon.svg](asg-tracker/favicon.svg) | [favicon.ico](asg-tracker/favicon.ico) |
-| APAK.Notifications | Колокольчик | Золотисто-жёлтый | [favicon.svg](apak-notifications/favicon.svg) | [favicon.ico](apak-notifications/favicon.ico) |
+| APAK.notifications | Крупная голова робота и рация | Золотисто-жёлтый | [favicon.svg](apak-notifications/favicon.svg) | [favicon.ico](apak-notifications/favicon.ico) |
 
-Для Backup и ASG полные фирменные логотипы с роботом и названием пока ожидают разработки. Для APAK.notifications доступен [полный логотип с роботом и рацией](apak-notifications/README.md); его самостоятельный фавикон с колокольчиком сохраняется.
+Для Backup и ASG полные фирменные логотипы с роботом и названием пока ожидают разработки. Для APAK.notifications доступен [полный логотип с роботом и рацией](apak-notifications/README.md); 23 декабря 2026 года его фавикон обновлён до упрощённого робота с рацией в той же цветовой гамме.
 
 ## Файлы в каждой папке проекта
 
