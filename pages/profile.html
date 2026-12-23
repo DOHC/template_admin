@@ -1,0 +1,24 @@
+<div class="page-heading">
+  <div><div class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</div><h1>Мой профиль</h1><p>Личные данные и параметры учётной записи.</p></div>
+</div>
+<div class="grid grid-2">
+  <form class="card" id="profile-form">
+    <div class="profile-overview"><div class="avatar" id="profile-avatar" aria-hidden="true">П</div><div><h2 id="profile-display-name">Пётр</h2><p class="muted">Администратор</p></div></div>
+    <label class="field-label" for="profile-name">Имя</label>
+    <input id="profile-name" name="name" autocomplete="name" value="Пётр" required maxlength="60">
+    <label class="field-label" for="profile-email">Электронная почта</label>
+    <input id="profile-email" name="email" autocomplete="email" type="email" value="petr@example.com" required>
+    <label class="field-label" for="profile-role">Роль в системе</label>
+    <input id="profile-role" value="Администратор" readonly>
+    <div class="form-actions"><button class="btn btn-primary" type="submit"><svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#check"></use></svg>Сохранить профиль</button></div>
+  </form>
+  <div class="card">
+    <h2>Параметры профиля</h2>
+    <p class="muted">Имя и роль отображаются в общем блоке пользователя внизу левой панели. Там же можно переключить светлую и тёмную темы.</p>
+    <div class="notice">Это демонстрационный профиль. Изменения действуют до перезагрузки страницы.</div>
+    <div class="divider"></div>
+    <h3>Доступ к проекту</h3>
+    <p class="muted">Администратору доступны рабочая зона, настройки и инструменты выбранного проекта.</p>
+    <a class="btn" href="#settings/settings" data-page="settings" data-target-workspace="settings"><svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#settings"></use></svg>Общие настройки</a>
+  </div>
+</div>

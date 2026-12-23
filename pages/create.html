@@ -1,1 +1,34 @@
-<div class="page-heading"><div><div class="eyebrow">ПРОЕКТЫ / СОЗДАНИЕ</div><h1>Новый проект</h1><p>Пример формы создания с обязательными полями.</p></div></div><form class="card demo-form"><div class="notice">Заполните основные сведения. Дополнительные настройки можно задать позднее.</div><div class="form-grid"><div><label class="field-label">Название *</label><input required placeholder="Например, Apak.Storage"></div><div><label class="field-label">Код проекта *</label><input required placeholder="apak-storage"></div><div><label class="field-label">Тип проекта</label><select><option>Веб-приложение</option><option>Инфраструктура</option><option>Сервис</option></select></div><div><label class="field-label">Ответственный</label><select><option>Пётр</option><option>Алексей</option><option>Мария</option></select></div></div><label class="field-label">Описание</label><textarea placeholder="Краткое описание назначения проекта"></textarea><div class="form-actions"><button type="reset" class="btn">Очистить</button><button type="submit" class="btn btn-primary">Создать проект</button></div></form>
+<div class="page-heading">
+  <div>
+    <div class="eyebrow">ПРОЕКТЫ / СОЗДАНИЕ</div>
+    <h1>Новый проект</h1>
+    <p>Пример формы создания с обязательными полями.</p>
+  </div>
+</div>
+<form class="card demo-form">
+  <div class="notice">Заполните основные сведения. Дополнительные настройки можно задать позднее.</div>
+  <div class="form-grid">
+    <div>
+      <label class="field-label" for="create-name">Название *</label>
+      <input id="create-name" name="name" required placeholder="Например, Apak.Storage">
+    </div>
+    <div>
+      <label class="field-label" for="create-code">Код проекта *</label>
+      <input id="create-code" name="code" required placeholder="apak-storage">
+    </div>
+    <div>
+      <label class="field-label" for="create-type">Тип проекта</label>
+      <select id="create-type" name="type"><option>Веб-приложение</option><option>Инфраструктура</option><option>Сервис</option></select>
+    </div>
+    <div>
+      <label class="field-label" for="create-owner">Ответственный</label>
+      <select id="create-owner" name="owner"><option>Пётр</option><option>Алексей</option><option>Мария</option></select>
+    </div>
+  </div>
+  <label class="field-label" for="create-description">Описание</label>
+  <textarea id="create-description" name="description" placeholder="Краткое описание назначения проекта"></textarea>
+  <div class="form-actions">
+    <button type="reset" class="btn">Очистить</button>
+    <button type="submit" class="btn btn-primary"><svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#plus"></use></svg> Создать проект</button>
+  </div>
+</form>

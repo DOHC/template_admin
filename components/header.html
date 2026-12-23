@@ -1,1 +1,26 @@
-<button class="top-icon mobile-menu" id="mobile-menu" aria-label="Открыть меню">☰</button><div class="breadcrumbs" id="breadcrumbs">Демо / Обзор</div><div class="top-actions"><span class="tag" id="project-tag">Apak.Backup</span><button class="top-icon" id="notifications" title="Уведомления" aria-label="Уведомления">♧</button></div>
+<div class="topbar-navigation">
+  <button class="icon-button mobile-menu" id="mobile-menu" type="button" aria-label="Открыть меню" aria-controls="sidebar" aria-expanded="false">
+    <svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#menu"></use></svg>
+  </button>
+  <nav class="breadcrumbs" id="breadcrumbs" aria-label="Хлебные крошки"></nav>
+</div>
+<div class="top-actions">
+  <div class="notification-anchor">
+    <button class="icon-button notification-button" id="notifications" type="button" aria-label="Уведомления: 3 непрочитанных" aria-expanded="false" aria-controls="notification-panel" title="Уведомления">
+      <svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#bell"></use></svg>
+      <span class="notification-count" id="notification-count" aria-hidden="true">3</span>
+    </button>
+    <section class="notification-panel" id="notification-panel" aria-labelledby="notification-title" hidden>
+      <div class="notification-heading"><h2 id="notification-title">Уведомления</h2><span class="tag" id="notification-status">3 новых</span></div>
+      <ul class="notification-list">
+        <li><span class="notification-symbol"><svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#backup"></use></svg></span><div><strong>Резервная копия готова</strong><p>Все данные успешно сохранены.</p><span class="notification-time">5 минут назад</span></div></li>
+        <li><span class="notification-symbol"><svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#refresh"></use></svg></span><div><strong>Доступно обновление</strong><p>Новая версия готова к установке.</p><span class="notification-time">25 минут назад</span></div></li>
+        <li><span class="notification-symbol"><svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#user"></use></svg></span><div><strong>Новый участник проекта</strong><p>Алексей присоединился к команде.</p><span class="notification-time">Час назад</span></div></li>
+      </ul>
+      <button class="notification-read" id="mark-notifications-read" type="button"><svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#check"></use></svg>Отметить всё прочитанным</button>
+    </section>
+  </div>
+  <a class="icon-button" href="#settings/settings" data-page="settings" data-target-workspace="settings" aria-label="Открыть настройки" title="Настройки">
+    <svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#settings"></use></svg>
+  </a>
+</div>

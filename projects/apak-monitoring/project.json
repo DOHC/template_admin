@@ -2,7 +2,8 @@
   "id": "apak-monitoring",
   "name": "Apak.Monitoring",
   "shortName": "Mon",
-  "logo": "logo.svg",
+  "logo": "../../logos/apak-monitoring/logo.svg",
+  "logoLayout": "emblem",
   "theme": {
     "colors": {
       "primary": "#10B981",

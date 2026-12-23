@@ -1,2 +1,5 @@
-// Navigation is delegated by App.bindGlobal. This module is kept separate so projects can replace routing.
-window.AdminNavigation={go(page){window.navigate(page);},setWorkspace(name){if(window.App){window.App.workspace=name;window.App.renderNav();}}};
+// Replace this adapter when integrating a project-specific router.
+window.AdminNavigation = {
+  go(page) { return window.navigate(page); },
+  setWorkspace(name) { return window.App.selectWorkspace(name).catch(reportNavigationError); }
+};

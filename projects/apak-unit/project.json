@@ -2,7 +2,8 @@
   "id": "apak-unit",
   "name": "APAK.unit",
   "shortName": "unit",
-  "logo": "../../logos/apak-unit/favicon.svg",
+  "logo": "../../logos/apak-unit/logo.svg",
+  "logoLayout": "emblem",
   "theme": {
     "colors": {
       "primary": "#D92D20",

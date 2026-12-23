@@ -1,0 +1,35 @@
+<div class="page-heading">
+  <div>
+    <div class="eyebrow">ИНСТРУМЕНТЫ</div>
+    <h1>Резервное копирование</h1>
+    <p>Расписания и история заданий. Демонстрационные данные.</p>
+  </div>
+  <button type="button" class="btn btn-primary" data-action="backup-demo"><svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#backup"></use></svg> Запустить копирование</button>
+</div>
+<div class="grid grid-3">
+  <div class="card stat-card">
+    <div class="stat-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#check"></use></svg></div>
+    <div><div class="stat-label">Последнее задание</div><h2 style="margin:8px 0">Сегодня, 09:43</h2><span class="tag success">Завершено</span></div>
+  </div>
+  <div class="card stat-card">
+    <div class="stat-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#backup"></use></svg></div>
+    <div><div class="stat-label">Объём последней копии</div><div class="stat-value">2,4 ГБ</div><span class="muted">Файлы и конфигурация</span></div>
+  </div>
+  <div class="card stat-card">
+    <div class="stat-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#refresh"></use></svg></div>
+    <div><div class="stat-label">Расписание</div><h2 style="margin:8px 0">Ежедневно, 03:00</h2><span class="muted">Часовой пояс: Москва</span></div>
+  </div>
+</div>
+<div class="card" style="margin-top:18px">
+  <h2>История заданий</h2>
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead><tr><th scope="col">Задание</th><th scope="col">Запуск</th><th scope="col">Объём</th><th scope="col">Статус</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Основной сервер</strong><br><span class="muted">Полная копия</span></td><td>Сегодня, 09:43</td><td>2,4 ГБ</td><td><span class="tag success">Завершено</span></td></tr>
+        <tr><td><strong>Конфигурация проекта</strong><br><span class="muted">По расписанию</span></td><td>Сегодня, 03:00</td><td>18 МБ</td><td><span class="tag success">Завершено</span></td></tr>
+        <tr><td><strong>Файлы приложений</strong><br><span class="muted">Ручной запуск</span></td><td>Вчера, 18:32</td><td>—</td><td><span class="tag warning">Требует проверки</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>

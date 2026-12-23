@@ -1,5 +1,12 @@
-<button class="rail-item active" data-workspace="work" data-tooltip="Рабочая зона" aria-label="Рабочая зона" title="Рабочая зона"><span class="icon" aria-hidden="true">▦</span></button>
-<button class="rail-item" data-workspace="settings" data-tooltip="Настройки" aria-label="Настройки" title="Настройки"><span class="icon" aria-hidden="true">⚙</span></button>
-<button class="rail-item" data-workspace="tools" data-tooltip="Инструменты" aria-label="Инструменты" title="Инструменты"><span class="icon" aria-hidden="true">⚒</span></button>
-<button class="rail-item" data-workspace="demo" data-tooltip="Демо" aria-label="Демо" title="Демо"><span class="icon" aria-hidden="true">✣</span></button>
-<div class="rail-spacer"></div><button class="rail-item" id="rail-theme" data-tooltip="Сменить тему" aria-label="Сменить тему" title="Сменить тему"><span class="icon" aria-hidden="true">☼</span></button>
+<button class="rail-item" type="button" data-workspace="work" data-tooltip="Рабочая зона" aria-label="Рабочая зона" aria-pressed="true" aria-controls="sidebar-nav">
+  <svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#work"></use></svg>
+</button>
+<button class="rail-item" type="button" data-workspace="settings" data-tooltip="Настройки" aria-label="Настройки" aria-pressed="false" aria-controls="sidebar-nav">
+  <svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#settings"></use></svg>
+</button>
+<button class="rail-item" type="button" data-workspace="tools" data-tooltip="Инструменты" aria-label="Инструменты" aria-pressed="false" aria-controls="sidebar-nav">
+  <svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#tools"></use></svg>
+</button>
+<button class="rail-item" type="button" data-workspace="demo" data-tooltip="Демонстрация" aria-label="Демонстрация" aria-pressed="false" aria-controls="sidebar-nav">
+  <svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#demo"></use></svg>
+</button>

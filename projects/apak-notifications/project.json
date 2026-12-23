@@ -2,7 +2,8 @@
   "id": "apak-notifications",
   "name": "APAK.Notifications",
   "shortName": "Notify",
-  "logo": "logo.svg",
+  "logo": "../../logos/apak-notifications/logo.svg",
+  "logoLayout": "emblem",
   "theme": {
     "colors": {
       "primary": "#d58a38",

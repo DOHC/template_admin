@@ -2,7 +2,8 @@
   "id": "apak-hosting",
   "name": "Apak.Hosting",
   "shortName": "Host",
-  "logo": "logo.svg",
+  "logo": "../../logos/apak-hosting/logo.svg",
+  "logoLayout": "emblem",
   "theme": {
     "colors": {
       "primary": "#F97316",

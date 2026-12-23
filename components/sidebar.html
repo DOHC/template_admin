@@ -1,4 +1,19 @@
-<div class="sidebar-brand"><img id="sidebar-logo" src="" alt=""><span id="sidebar-brand">Apak<span>Admin</span></span></div>
-<select class="project-select" id="project-select" aria-label="Выбрать проект"></select>
-<div id="sidebar-nav"></div>
-<div class="sidebar-bottom"><div class="user-row"><div class="avatar">П</div><div><strong>Пётр</strong><br><span class="muted">Администратор</span></div></div><span>Демо-интерфейс · v0.1</span></div>
+<header class="sidebar-branding">
+  <button class="sidebar-close icon-button" id="sidebar-close" type="button" aria-label="Закрыть меню">
+    <svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#close"></use></svg>
+  </button>
+  <a class="sidebar-brand" id="brand-link" href="#work/dashboard" data-page="dashboard" data-target-workspace="work" aria-label="На главную">
+    <img class="brand-logo" id="sidebar-logo" alt="" width="128" height="128">
+    <span id="sidebar-brand">Apak Admin</span>
+  </a>
+  <label class="sr-only" for="project-select">Выбрать проект</label>
+  <div class="project-picker">
+    <select class="project-select" id="project-select"></select>
+    <svg class="icon" aria-hidden="true"><use href="assets/icons/admin.svg#chevron-down"></use></svg>
+  </div>
+</header>
+<div class="sidebar-navigation">
+  <nav class="workspace-rail" id="workspace-rail" aria-label="Разделы"></nav>
+  <nav class="sidebar-submenu" id="sidebar-nav" aria-label="Подразделы"></nav>
+</div>
+<footer class="sidebar-user" id="sidebar-user"></footer>

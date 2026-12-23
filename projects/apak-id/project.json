@@ -2,7 +2,8 @@
   "id": "apak-id",
   "name": "ApakID",
   "shortName": "ID",
-  "logo": "logo.svg",
+  "logo": "../../logos/apak-id/logo.svg",
+  "logoLayout": "emblem",
   "theme": {
     "colors": {
       "primary": "#078FF2",
