@@ -38,6 +38,12 @@
       "config": "project.json"
     },
     {
+      "id": "apak-unit",
+      "name": "APAK.unit",
+      "description": "Товары, склады, маркировка и синхронизация",
+      "config": "project.json"
+    },
+    {
       "id": "demo",
       "name": "Apak Admin Demo",
       "description": "Нейтральная демонстрационная тема",

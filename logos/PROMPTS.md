@@ -64,3 +64,45 @@ PNG получен с прозрачным внешним фоном, разме
 Свечение двух глаз дополнительно сглажено средствами самого SVG: мелкие ступенчатые контуры ореола заменены золотистыми копиями центральных контуров с двумя фильтрами `feGaussianBlur`. Белые центральные контуры глаз сохранены. Сравнение рендеров подтвердило, что за пределами области глаз изображение не изменилось. В итоговом SVG 129 контуров и 2 фильтра, встроенных растров и внешних зависимостей нет.
 
 
+
+## APAK.unit
+
+Полный логотип создан 23 декабря 2026 года по референсам ApakID, Apak.Hosting и APAK.notifications. Точное имя выбрано пользователем: `APAK.unit`. Основная палитра — кораллово-красная, белая и тёмная графитовая. Робот сканирует маркировку на коробке; круговые стрелки обозначают синхронизацию, стеллаж с меткой — местоположение товара. Мозаичный код на коробке является элементом иллюстрации и не содержит данных реального товара.
+
+### Промпт генерации
+
+```text
+Use case: logo-brand.
+Create ONE finished full-size brand badge logo for "APAK.unit", a new product in the existing Apak family. APAK.unit is software for individual product traceability and mandatory product marking, inventory and warehouse locations, with synchronization to enterprise accounting and online marketplaces. The dominant message is identifying and verifying a specific physical product by its marking code.
+Reference image 1 (ApakID) defines the exact familiar mascot: cute glossy white robot, rounded helmet, dark faceplate, two happy curved luminous eyes, round ear discs, rounded white hands, clean dark outlines.
+Reference image 2 (Apak.Hosting) defines the family composition: tall rounded shield with domed top and soft rounded bottom point, thick colored exterior rim, white inset border, dark opaque interior, large robot in the upper two thirds, a broad orbital swoosh and bold centered white wordmark, with one compact thematic icon below the wordmark.
+Reference image 3 (APAK.notifications) confirms this same robot character and illustration style. Build a new sibling, not a radio or hosting logo.
+
+Main scene: the robot is scanning the marking label on ONE large parcel / product carton that it holds in its left hand. In its right hand the robot holds a clearly recognizable compact pistol-grip BARCODE SCANNER aimed at the parcel. The scanner is friendly warehouse equipment with a wide rounded rectangular scan head and short ergonomic handle, NOT a weapon and not a walkie-talkie. Keep the scanner and carton large, simple and readable. The parcel is white/light warm gray with broad coral-red edge panels, tape seam, and a single large square white marking label on its front. On the label show a stylized dark Data Matrix-like square mosaic with two solid adjacent border sides and simple block modules, not three QR finder eyes. This is only an illustrative nonfunctional code; no actual product data or tiny lettering. A short restrained coral scan line and one clean checkmark next to the label convey verification. Avoid any laser glow outside the badge.
+Keep the familiar robot's head large and expressive. Balanced front-facing three-quarter pose, cheerful and competent, lightly cradling the product while scanning it. No human hands. No background scenes.
+
+Distinct new product color identity: CORAL RED / VERMILION red, approximately #F04438 primary and #FF8177 highlights, white robot, pale cool gray shading, deep charcoal with a warm reddish undertone #24191E inside the shield. Keep the accent visibly red, not golden yellow, orange, magenta/raspberry, purple, green, or blue. Smooth polished vector-like illustration with restrained shading, few clean flat areas and crisp outlines. No highly textured rendering.
+Use the characteristic broad coral orbital swoosh under the robot as a clean curved arrow with a subtle opposing arrowhead to suggest bidirectional synchronization; it should still read as the familiar family ribbon.
+Below the wordmark, add ONE small clean warehouse-storage pictogram: a simple shelf holding two cartons with a little location marker. Keep it subordinate and centered. No marketplace logos, no 1C logo, no official certification logo, no extra floating network icons.
+
+The only text must read EXACTLY "APAK.unit": uppercase A P A K, a period, lowercase u n i t. One bold clean white sans-serif line in the lower-middle, wide and clearly readable. Exact spelling and case. Do not write Apak.Unit, MARK, STOCK or other text. No slogan, no labels.
+Maintain the same recognizable shield proportions and family composition, with comfortable 4 percent transparent padding on every edge, no cropping.
+Output ONE isolated finished logo with a genuinely transparent exterior alpha. Only OUTSIDE the shield is transparent. The entire shield interior and all robot, product and text shapes are opaque. Crisp clean closed outer border. No exterior backdrop, no checkerboard, no white rectangular background, no cast shadow, no fuzzy halo or detached particles.
+```
+
+### Подготовка прозрачного фона
+
+Для окончательной PNG-версии выполнена отдельная очистка внешнего прозрачного контура встроенным генератором с сохранением рисунка и надписи.
+
+```text
+Use case: precise-object-edit / background-extraction.
+Image 1 is the exact approved APAK.unit logo. DO NOT redesign, redraw, rearrange, or change any content. Preserve the robot, scanner, carton, marking mosaic, arrows, warehouse shelves, colors, lettering "APAK.unit", shield shape and composition exactly.
+The requested edit is exclusively professional transparency cleanup. Make the whole continuous SHIELD INTERIOR completely opaque alpha 255, including dark regions, all white lettering, robot, parcel, borders and colors. Outside the actual closed coral-red shield border make the background fully transparent alpha 0. Remove ALL isolated colored flecks, tiny stray pixels, detached dust, noisy fringe and faint haze lying OUTSIDE the closed shield outline, including the specks below and to the sides. The boundary should be a smooth crisp antialiased edge with only a narrow 1-pixel antialias transition; no semitransparency across the interior.
+Keep 1254x1254 square framing and existing padding, no cropping or changes in geometry. No new shapes, no changes to text or its case, no additional border or cast shadow. Absolutely no checkerboard or solid background. Output the cleaned finished RGBA PNG; only the outer area should be transparent.
+```
+
+### Векторный экспорт и фавикон
+
+Полный PNG имеет размер 1254 × 1254 px, RGBA и сохранён без последующих растровых правок. SVG получен VTracer 0.6.15 по общим параметрам раздела «Векторный экспорт»: 202 контура, 2 фильтра `feGaussianBlur` для свечения глаз, `viewBox="0 0 1254 1254"`. Вектор не содержит встроенных растров, шрифтов и внешних ресурсов. Свечение глаз сглажено средствами SVG, остальные градиенты частично упрощены до цветовых областей. PNG и SVG проверены на светлом и тёмном фоне.
+
+Фавикон создан отдельно по исходной композиции логотипа: голова робота и крупная коробка с галочкой. В нём нет надписи, кода маркировки, сканера, ленты и стеллажей. SVG содержит 15 контуров; PNG 16, 32, 48, 180, 192 и 512 px отрендерены из него. ICO включает варианты 16, 32 и 48 px. Точное задание сохранено в [FAVICON_PROMPTS.json](FAVICON_PROMPTS.json).

@@ -3,7 +3,7 @@
 
   const projects = new Set([
     "apak-id", "apak-backup", "apak-monitoring", "apak-hosting",
-    "apak-notifications", "asg-tracker", "apak-kvn", "demo"
+    "apak-notifications", "asg-tracker", "apak-kvn", "apak-unit", "demo"
   ]);
 
   window.setProjectFavicon = function (projectId, defaultProjectId) {
