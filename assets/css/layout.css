@@ -83,7 +83,7 @@
 .notification-read:hover { background: var(--surface-2); }
 .notification-read:disabled { cursor: default; color: var(--muted); }
 .notification-read .icon { width: 20px; height: 20px; }
-.page-content { padding: clamp(24px, 3.5vw, 52px); max-width: 1660px; margin: auto; outline: none; }
+.page-content { width: 100%; min-width: 0; max-width: none; padding: clamp(24px, 3.5vw, 52px); margin: 0; outline: none; }
 .mobile-menu, .sidebar-close { display: none; }
 .sidebar-backdrop { position: fixed; inset: 0; background: #02081799; backdrop-filter: blur(3px); z-index: 30; }
 @media (max-height: 800px) and (min-width: 981px) {
